@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>rational</title>
+  <meta name="description" content="rational 的个人小站。">
+  <meta name="theme-color" content="#fdfbf7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161512" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="site-header">
+    <a class="site-brand" href="index.html">
+      <img class="site-brand__mark" src="images/avatar-32.jpg" srcset="images/avatar-32.jpg 32w, images/avatar-64.jpg 64w" sizes="36px" width="36" height="36" alt="">
+      <span>rational</span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="about.html">关于</a>
+      <a href="movie.html">动漫</a>
+    </nav>
+  </header>
+
+  <main id="main" class="site-main">
+    <h1 class="visually-hidden">rational</h1>
+    <p class="home-intro">远赴人间惊鸿宴，一睹人间盛世颜。</p>
+
+    <ul class="entry-list">
+      <li>
+        <a href="rebuild.html">网站的重建</a>
+        <span class="meta">2026-12-24</span>
+      </li>
+    </ul>
+  </main>
+
+  <footer class="site-footer">
+    <nav aria-label="页脚导航">
+      <a href="about.html">关于</a>
+      <a href="movie.html">动漫</a>
+    </nav>
+    <p>© 2023–<span id="year"></span> rational</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>关于 · rational</title>
+  <meta name="description" content="关于 rational：2025 届本科，目前在苏州做技术工程师。">
+  <meta name="theme-color" content="#fdfbf7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161512" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="site-header">
+    <a class="site-brand" href="index.html">
+      <img class="site-brand__mark" src="images/avatar-32.jpg" srcset="images/avatar-32.jpg 32w, images/avatar-64.jpg 64w" sizes="36px" width="36" height="36" alt="">
+      <span>rational</span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="about.html" aria-current="page">关于</a>
+      <a href="movie.html">动漫</a>
+    </nav>
+  </header>
+
+  <main id="main" class="site-main">
+    <div class="page-header">
+      <h1>关于</h1>
+    </div>
+
+    <div class="prose">
+      <p>双非本，21 级，25 届，计算机选手。</p>
+      <p>目前在苏州做技术工程师。平时也会用用各类 AI，但研究不深，还在边用边学的阶段。</p>
+      <p>曾经是打开电脑，开始玩游戏；现在是打开 AI，开始对话。</p>
+      <p>之前一直玩 3D 坦克，坚持了很多年，算是一种信仰。现在空了会玩玩 OW。</p>
+    </div>
+
+    <div class="page-header" style="margin-top: 3.5rem;">
+      <h1>联系</h1>
+    </div>
+
+    <div class="prose">
+      <p>邮箱：<a href="mailto:zjh-869@outlook.com">zjh-869@outlook.com</a></p>
+      <p>GitHub：<a href="https://github.com/rational-zjh" target="_blank" rel="noopener">github.com/rational-zjh</a></p>
+    </div>
+
+    <div class="page-header" style="margin-top: 3.5rem;">
+      <h1>友链</h1>
+    </div>
+
+    <div class="prose">
+      <p style="display: inline-flex; align-items: center; gap: 1.2rem;">
+        大佬同学
+        <a href="https://sjdhome.com" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 0.4rem;">
+          <img src="images/sjdhome-32.jpg" srcset="images/sjdhome-32.jpg 32w, images/sjdhome-64.jpg 64w" sizes="36px" width="36" height="36" alt="" style="border-radius: 50%;">
+          sjdhome.com
+        </a>
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <nav aria-label="页脚导航">
+      <a href="index.html">首页</a>
+      <a href="movie.html">动漫</a>
+    </nav>
+    <p>© 2023–<span id="year"></span> rational</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+</body>
+</html>

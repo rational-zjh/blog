@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>网站的重建 · rational</title>
+  <meta name="description" content="rational 网站的第一次重建记录。">
+  <meta name="theme-color" content="#fdfbf7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161512" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="site-header">
+    <a class="site-brand" href="index.html">
+      <img class="site-brand__mark" src="images/avatar-32.jpg" srcset="images/avatar-32.jpg 32w, images/avatar-64.jpg 64w" sizes="36px" width="36" height="36" alt="">
+      <span>rational</span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="about.html">关于</a>
+      <a href="movie.html">动漫</a>
+    </nav>
+  </header>
+
+  <main id="main" class="site-main">
+    <div class="page-header">
+      <h1>网站的重建</h1>
+      <p>2026-12-24</p>
+    </div>
+
+    <div class="prose">
+      <p>从2023年5月29号做完后，就一直没有更新。2026年12月24号，这天更新了下。删掉了一些无效的页面，以及参考了某佬的网站。要感谢AI神圣的能力让我修改得如此快。</p>
+      <p>不知道下次更新是什么时候，看心情吧</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <nav aria-label="页脚导航">
+      <a href="index.html">首页</a>
+      <a href="about.html">关于</a>
+      <a href="movie.html">动漫</a>
+    </nav>
+    <p>© 2023–<span id="year"></span> rational</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+</body>
+</html>

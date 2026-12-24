@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>文章标题 · rational</title>
+  <meta name="description" content="一句话简介">
+  <meta name="theme-color" content="#fdfbf7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161512" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="site-header">
+    <a class="site-brand" href="index.html">
+      <img class="site-brand__mark" src="images/avatar-32.jpg" srcset="images/avatar-32.jpg 32w, images/avatar-64.jpg 64w" sizes="36px" width="36" height="36" alt="">
+      <span>rational</span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="about.html">关于</a>
+      <a href="movie.html">动漫</a>
+    </nav>
+  </header>
+
+  <main id="main" class="site-main">
+    <!-- ====== 改这里：文章大标题和日期 ====== -->
+    <div class="page-header">
+      <h1>文章大标题</h1>
+      <p>2026-12-24</p>
+    </div>
+
+    <div class="prose">
+      <!-- ====== 正文从这里开始，下面是各种用法示例 ====== -->
+
+      <!-- 普通段落：直接写文字 -->
+      <p>这是一段普通文字。你想写什么就写什么，写一段就用一对 &lt;p&gt;&lt;/p&gt; 包起来。</p>
+
+      <p>第二段。段落之间会自动有间距，不用管。</p>
+
+      <!-- 小标题：如果文章里想分小节，用 h2 -->
+      <h2>这是一个小节标题</h2>
+
+      <p>小节下面的正文。</p>
+
+      <!-- 引用：想引用一句别人的话，或者自己的感想 -->
+      <blockquote>
+        <p>「这里放引用的话，会自动带左边一条竖线」</p>
+      </blockquote>
+
+      <!-- 图片：单张图，居中显示 -->
+      <figure>
+        <img src="images/articles/example.jpg" alt="图片说明" loading="lazy">
+        <figcaption>图片下方的小字说明（可以不写）</figcaption>
+      </figure>
+
+      <!-- 两张图并排 -->
+      <div class="gallery">
+        <figure><img src="images/articles/example1.jpg" alt="" loading="lazy"><figcaption>图1</figcaption></figure>
+        <figure><img src="images/articles/example2.jpg" alt="" loading="lazy"><figcaption>图2</figcaption></figure>
+      </div>
+
+      <!-- 链接：想跳到别的网站 -->
+      <p>参考链接：<a href="https://example.com" target="_blank" rel="noopener">example.com</a></p>
+
+      <!-- ====== 正文到此结束 ====== -->
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <nav aria-label="页脚导航">
+      <a href="index.html">首页</a>
+      <a href="about.html">关于</a>
+      <a href="movie.html">动漫</a>
+    </nav>
+    <p>© 2023–<span id="year"></span> rational</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+</body>
+</html>
